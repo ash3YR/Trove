@@ -1,0 +1,12 @@
+# Core backend dependencies (needed to run the API right now)
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-multipart
+sqlmodel
+
+# HTTP client (LLM providers, tests)
+httpx
+
+# Dev
+pytest

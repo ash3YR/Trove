@@ -1,0 +1,10 @@
+# Extra dependencies for later phases (document parsing, embeddings, vector search).
+# Install when needed with:
+#   uv pip install -r requirements-ml.txt --python .venv\Scripts\python.exe
+pymupdf
+python-pptx
+python-docx
+tiktoken
+fastembed
+lancedb
+scikit-learn
