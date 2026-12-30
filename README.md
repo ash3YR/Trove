@@ -4,6 +4,8 @@ Trove is a local-first study workspace: upload PDFs, slides, and notes, then
 search them, ask questions with page-level citations, and organize everything
 into topics.
 
+TLDR: idea is making it like Zettlekasten on steroids
+
 ## Project structure
 
 ```
